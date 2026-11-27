@@ -1,0 +1,9 @@
+{
+  "name": "apresentacao-papelaria-confiance",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Apresentação web interativa de Modelagem de Sistemas para o projeto Livraria & Papelaria Confiance (SENAI - T DESI 2026/1 N1).",
+  "scripts": {
+    "dev": "npx serve ."
+  }
+}
